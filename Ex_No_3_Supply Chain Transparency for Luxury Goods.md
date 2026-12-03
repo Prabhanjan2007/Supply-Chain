@@ -61,8 +61,17 @@ Buyers can check the authenticity before purchasing.
 # High-Level Overview:
 Helps prevent counterfeit luxury goods.
 
-
 Teaches real-world supply chain use cases.
+
+
+# OUTPUT :
+
+<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 15 31 (1)" src="https://github.com/user-attachments/assets/841fe35a-0924-47c1-9dc1-91a9153fabc8" />
+<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 15 31" src="https://github.com/user-attachments/assets/8c6c2c3e-0957-45f3-84e3-b44d09dcec1a" />
+<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 15 32" src="https://github.com/user-attachments/assets/549e5abb-35a8-4841-b151-e9f512939f23" />
+
+
 
 # RESULT : 
 
+Successfully developed a smart contract that tracks the supply chain of luxury goods, ensuring authenticity.
