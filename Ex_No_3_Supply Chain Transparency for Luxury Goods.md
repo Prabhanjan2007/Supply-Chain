@@ -66,9 +66,10 @@ Teaches real-world supply chain use cases.
 
 # OUTPUT :
 
-<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 15 31 (1)" src="https://github.com/user-attachments/assets/841fe35a-0924-47c1-9dc1-91a9153fabc8" />
-<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 15 31" src="https://github.com/user-attachments/assets/8c6c2c3e-0957-45f3-84e3-b44d09dcec1a" />
-<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 15 32" src="https://github.com/user-attachments/assets/549e5abb-35a8-4841-b151-e9f512939f23" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-03 130008" src="https://github.com/user-attachments/assets/d004da59-2d49-4712-970b-7fbbfda66c83" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-03 130147" src="https://github.com/user-attachments/assets/68ad53be-4878-474f-96fc-d5b0560368c0" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-03 130232" src="https://github.com/user-attachments/assets/adfd28eb-3a2c-4634-991c-558ef759dc6e" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-03 130302" src="https://github.com/user-attachments/assets/cdf8a95f-a2ed-4fe5-a516-cbad34d0fee5" />
 
 
 
